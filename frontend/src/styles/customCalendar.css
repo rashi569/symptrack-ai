@@ -1,0 +1,11 @@
+.react-calendar__tile.highlighted-day {
+  background-color: #00796b !important; /* Tailwind teal-500 */
+  color: white !important;
+  border-radius: 50% !important;
+  height: 35px !important;
+  width: 35px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
